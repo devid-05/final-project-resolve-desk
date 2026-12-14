@@ -1,0 +1,6 @@
+# ResolveDesk Cron Schedule
+# Run SLA escalation alert check every 15 minutes
+*/15 * * * * cd /app/applet && /usr/bin/env bash scripts/check-escalations.sh >> reports/cron-escalations.log 2>&1
+
+# Generate daily automated complaint summary report at 08:00 UTC
+0 8 * * * cd /app/applet && /usr/bin/env bash scripts/generate-complaint-summary.sh >> reports/cron-summary.log 2>&1

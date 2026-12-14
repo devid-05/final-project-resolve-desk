@@ -1,0 +1,8 @@
+{
+  "name": "ResolveDesk",
+  "description": "Responsive complaint registration portal, officer triage board, and automated escalation operations console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
